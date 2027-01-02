@@ -1,0 +1,18 @@
+{
+  "name": "晨光早报 · Morning Brief",
+  "short_name": "晨光早报",
+  "description": "早上睁眼 3 分钟看完：天气、要闻、自选资讯、四平台游戏史低、周五周末玩法、旋律推歌与每日灵签。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
